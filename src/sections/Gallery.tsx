@@ -1,12 +1,12 @@
 import { useRef } from 'react';
 import SectionHead from '../components/SectionHead';
 import { GALLERY } from '../data/content';
-import { scrollTrack, useAutoScroll, usePrefersReducedMotion } from '../hooks/useAutoScroll';
+import { useAutoScroll, usePrefersReducedMotion } from '../hooks/useAutoScroll';
 
 export default function Gallery() {
   const trackRef = useRef<HTMLDivElement>(null);
   const reduced = usePrefersReducedMotion();
-  useAutoScroll(trackRef);
+  const track = useAutoScroll(trackRef);
 
   // Duplicate the set for the seamless loop (skipped under reduced motion).
   const items = reduced ? GALLERY : [...GALLERY, ...GALLERY];
@@ -28,10 +28,10 @@ export default function Gallery() {
           ))}
         </div>
         <div className="tml-nav">
-          <button onClick={() => scrollTrack(trackRef, -1, 402)} aria-label="Previous">
+          <button onClick={() => track.nudge(-1, 402)} aria-label="Previous">
             ‹
           </button>
-          <button onClick={() => scrollTrack(trackRef, 1, 402)} aria-label="Next">
+          <button onClick={() => track.nudge(1, 402)} aria-label="Next">
             ›
           </button>
         </div>

@@ -1,51 +1,83 @@
-import { useEffect, useState, type RefObject } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
+
+/** Imperative control returned by {@link useAutoScroll}. */
+export type AutoScrollControl = {
+  /** Move the track by one card; pauses the marquee so the smooth scroll isn't cancelled. */
+  nudge: (dir: number, amount: number) => void;
+};
 
 /**
  * Seamless auto-scrolling marquee for horizontal tracks, ported from the
  * reference site: renders children twice, then continuously increments
  * scrollLeft, resetting at the halfway point. Pauses on hover / drag and
  * is disabled entirely under `prefers-reduced-motion`.
+ *
+ * Returns a `nudge` control for the ‹ › arrows. While a nudge is running the
+ * marquee is paused, otherwise the per-frame `scrollLeft` writes would abort
+ * the browser's native smooth scroll and the arrows would appear dead.
  */
-export function useAutoScroll(ref: RefObject<HTMLElement | null>) {
+export function useAutoScroll(ref: RefObject<HTMLElement | null>): AutoScrollControl {
+  const control = useRef<AutoScrollControl>({ nudge: () => {} });
+
   useEffect(() => {
     const track = ref.current;
     if (!track) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    // Scroll-snap fights the JS auto-scroll — turn it off while auto-scrolling.
-    track.style.scrollSnapType = 'none';
+    const reduced = !!(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
 
     let half = track.scrollWidth / 2;
-    let paused = false;
+    let hoverPaused = false;
+    let manualPaused = false;
     let raf = 0;
+    let resumeTimer = 0;
 
     const onResize = () => {
       half = track.scrollWidth / 2;
     };
     const pause = () => {
-      paused = true;
+      hoverPaused = true;
     };
     const resume = () => {
-      paused = false;
+      hoverPaused = false;
     };
 
-    window.addEventListener('resize', onResize);
-    track.addEventListener('mouseenter', pause);
-    track.addEventListener('mouseleave', resume);
-    track.addEventListener('pointerdown', pause);
-    window.addEventListener('pointerup', resume);
-
     const loop = () => {
-      if (!paused) {
+      if (!hoverPaused && !manualPaused) {
         track.scrollLeft += 0.5; // ~30px/sec, matching the reference
         if (track.scrollLeft >= half) track.scrollLeft -= half;
       }
       raf = requestAnimationFrame(loop);
     };
-    raf = requestAnimationFrame(loop);
+
+    if (!reduced) {
+      // Scroll-snap fights the JS auto-scroll — turn it off while auto-scrolling.
+      track.style.scrollSnapType = 'none';
+      window.addEventListener('resize', onResize);
+      track.addEventListener('mouseenter', pause);
+      track.addEventListener('mouseleave', resume);
+      track.addEventListener('pointerdown', pause);
+      window.addEventListener('pointerup', resume);
+      raf = requestAnimationFrame(loop);
+    }
+
+    control.current.nudge = (dir, amount) => {
+      if (!reduced) {
+        manualPaused = true;
+        window.clearTimeout(resumeTimer);
+        resumeTimer = window.setTimeout(() => {
+          manualPaused = false;
+        }, 600);
+      }
+      track.scrollBy({ left: dir * amount, behavior: 'smooth' });
+    };
 
     return () => {
+      control.current.nudge = () => {};
+      if (reduced) return;
       cancelAnimationFrame(raf);
+      window.clearTimeout(resumeTimer);
       window.removeEventListener('resize', onResize);
       track.removeEventListener('mouseenter', pause);
       track.removeEventListener('mouseleave', resume);
@@ -53,11 +85,8 @@ export function useAutoScroll(ref: RefObject<HTMLElement | null>) {
       window.removeEventListener('pointerup', resume);
     };
   }, [ref]);
-}
 
-/** Smoothly nudge a horizontal track by one card (used by the ‹ › arrows). */
-export function scrollTrack(ref: RefObject<HTMLElement | null>, dir: number, amount: number) {
-  ref.current?.scrollBy({ left: dir * amount, behavior: 'smooth' });
+  return control.current;
 }
 
 /**
