@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Internal working docs (not published)
+WEBSITE_PAGE_INVENTORY.md
