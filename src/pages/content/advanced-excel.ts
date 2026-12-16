@@ -1,0 +1,319 @@
+// AUTO-GENERATED from thexlacademy.com/advanced-excel — do not edit by hand.
+export const pageClass = 'pg-advanced-excel';
+export const title = "Advanced Excel Training \u2014 The XL Academy";
+export const description = "Master Advanced Excel \u2014 Pivot Tables, Power Query, dashboard design, and VBA Macros. Job-ready Excel training with placement assistance in Delhi, Gurugram, Noida & Online.";
+export const preselect = "Data Analytics";
+export const html = `<!-- Course Hero -->
+<section class="course-hero">
+  <div class="container course-hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span class="sep">›</span>
+        <a href="/#courses">Our Courses</a><span class="sep">›</span>
+        <span>Advanced Excel</span>
+      </nav>
+      <h1>Advanced Excel Training</h1>
+      <p class="course-hero-sub">Excel is in every office. Advanced Excel sets you apart. Go beyond basic spreadsheets — master Pivot Tables, Power Query, dashboard design, and Macros that automate hours of manual work.</p>
+      <div class="qbadges">
+        <span class="qbadge">⏱ <b>5-6 Weeks</b></span>
+        <span class="qbadge">🖥 <b>Online &amp; Offline</b></span>
+        <span class="qbadge">🎓 <b>Certificate Included</b></span>
+        <span class="qbadge">💼 <b>100% Placement Assistance</b></span>
+      </div>
+      <div class="course-hero-actions">
+        <button class="btn btn-primary" data-xon-click="openModal()">Book Free Demo Class</button>
+        <a href="https://wa.me/917303609096" target="_blank" rel="noopener" class="btn btn-wa">Get Details on WhatsApp</a>
+      </div>
+    </div>
+    <div class="course-hero-img-wrap">
+      <img src="/images/course-advanced-excel.png" alt="Advanced Excel &amp; Dashboarding Course" class="course-hero-img">
+    </div>
+  </div>
+</section>
+
+<!-- Info Strip -->
+<section class="info-strip">
+  <div class="container" style="padding-top:0;padding-bottom:0">
+    <div class="info-strip-inner">
+      <div class="info-item"><div class="info-ic">🕐</div><div><div class="info-val">5-6 Weeks</div><div class="info-lbl">Course Duration</div></div></div>
+      <div class="info-item"><div class="info-ic">👨‍💻</div><div><div class="info-val">Online &amp; Offline</div><div class="info-lbl">Learning Mode</div></div></div>
+      <div class="info-item"><div class="info-ic">🏆</div><div><div class="info-val">₹3 – 7 LPA</div><div class="info-lbl">Avg Salary</div></div></div>
+      <div class="info-item"><div class="info-ic">🚀</div><div><div class="info-val">New Batch Soon</div><div class="info-lbl">Limited Seats</div></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Tools & Technologies -->
+<section class="section courses">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Tools &amp; Technologies</span>
+      <h2>The Tools You'll Work With</h2>
+      <p>Hands-on practice with tools that directly map to MIS and analyst job descriptions.</p>
+    </div>
+    <div class="skills-grid" style="grid-template-columns:repeat(2,1fr)">
+      <div class="skill" style="padding:28px 14px"><div class="ic">📗</div>Microsoft Excel</div>
+      <div class="skill" style="padding:28px 14px"><div class="ic">🔄</div>Power Query</div>
+    </div>
+  </div>
+</section>
+
+<!-- Who Should Join -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Is This Course For You?</span>
+      <h2>Who Should Enroll</h2>
+      <p>Advanced Excel is the most in-demand office skill — here's who benefits most from this course.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="audience-ic">📊</div>
+        <div class="audience-title">MIS Executives</div>
+        <div class="audience-desc">Build dashboards that update automatically and impress management.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">📋</div>
+        <div class="audience-title">HR &amp; Finance Teams</div>
+        <div class="audience-desc">Automate monthly reports that currently take hours with macros.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">🎓</div>
+        <div class="audience-title">Fresh Graduates</div>
+        <div class="audience-desc">Advanced Excel is the first skill recruiters look for in analyst roles.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">🔄</div>
+        <div class="audience-title">Working Professionals</div>
+        <div class="audience-desc">Upgrade your existing Excel knowledge to an analyst-level skill.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Course Syllabus Section (AWDiz Style Accordion Layout — Navy & Orange Theme) -->
+<section class="section syllabus-section" id="syllabus">
+  <div class="container">
+    <div class="syllabus-top-bar">
+      <div class="section-head" style="margin-bottom:0;text-align:left">
+        <span class="eyebrow">Detailed Curriculum</span>
+        <h2>Advance Excel Course Syllabus</h2>
+        <p>Comprehensive Module Breakdown — Formulas, Pivot Tables, Dashboards &amp; VBA Macros</p>
+      </div>
+      <button class="syllabus-toggle-btn" id="toggleAllBtn" data-xon-click="toggleAllSyllabus()">
+        <span>▼</span> <span id="toggleAllTxt">Collapse Module</span>
+      </button>
+    </div>
+
+    <div class="syllabus-grid">
+      <!-- Module Advance Excel -->
+      <div class="syllabus-card active">
+        <div class="syllabus-header" data-xon-click="toggleSyllabus(this)">
+          <div class="syllabus-title-wrap">
+            <div class="syllabus-dot-box"><div class="syllabus-dot-inner"></div></div>
+            <div class="syllabus-title">Advance Excel</div>
+          </div>
+          <div class="syllabus-arrow">▼</div>
+        </div>
+        <div class="syllabus-body">
+          <ul class="syllabus-topics">
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 1</span>Interface, Keyboard Shortcuts &amp; Advanced Workbook Navigation</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 2</span>Advanced Logical Functions: IF, AND, OR, Nested IF, IFS, IFERROR, ISERROR</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 3</span>Lookup &amp; Reference Functions: VLOOKUP, HLOOKUP, INDEX-MATCH, XLOOKUP</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 4</span>Data Summarization with Pivot Tables &amp; Dynamic Pivot Charts</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 5</span>Modern Excel Dynamic Array Functions: UNIQUE, FILTER, SORT, SORTBY</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 6</span>Data Validation, Custom Rules &amp; Advanced Conditional Formatting</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 7</span>Text &amp; Date Functions: LEFT, RIGHT, MID, TEXT, CONCAT, DATEDIF, NETWORKDAYS</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 8</span>What-If Analysis: Goal Seek, Data Tables &amp; Scenario Manager</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 9</span>Power Query Basics: Extracting, Transforming &amp; Cleaning Raw Data</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 10</span>Interactive MIS Dashboard Creation &amp; KPI Visualization</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 11</span>Introduction to VBA Macros: Recording &amp; Editing Automation Scripts</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Module 12</span>Automating Daily Reporting Workflows &amp; Capstone Excel Project</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Career Outcomes -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Career Outcomes</span>
+      <h2>Roles Open to Advanced Excel Graduates</h2>
+      <p>Advanced Excel unlocks MIS and analyst roles across banking, operations, and IT services.</p>
+    </div>
+    <div class="outcomes-grid">
+      <div class="outcome-card">
+        <div class="outcome-role">📗 MIS Executive</div>
+        <div class="salary-pill">₹3 – 6 LPA</div>
+        <div class="outcome-cos">ICICI Bank, HDFC Bank, Axis Bank, Max Life, Kotak</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">📋 Operations Analyst</div>
+        <div class="salary-pill">₹3.5 – 7 LPA</div>
+        <div class="outcome-cos">Mahindra, Bajaj, DHL, Hitachi, Flipkart</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">📊 Data Analyst (Excel)</div>
+        <div class="salary-pill">₹3.5 – 7 LPA</div>
+        <div class="outcome-cos">TCS, Wipro, HCL, Infosys, Genpact, Mphasis</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">📈 Reporting Analyst</div>
+        <div class="salary-pill">₹3 – 6 LPA</div>
+        <div class="outcome-cos">Spectrum, Berina Cosmetics, Infopro, Zepto, Byju's</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Placement Companies -->
+<div class="companies-strip">
+  <div class="container">
+    <div class="co-label">Our students works at</div>
+    <div class="co-logos">
+      <div class="co-logo" title="Accenture">
+        <svg height="24" viewBox="0 0 115 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(6, 0)"><text x="0" y="24" font-family="'Poppins', sans-serif" font-weight="700" font-size="21" fill="#000000" letter-spacing="-0.5px">accenture</text><path d="M96 3L107 10.5L96 18L101 10.5L96 3Z" fill="#A100FF"/></g></svg>
+      </div>
+      <div class="co-logo" title="American Express">
+        <svg height="26" viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="32" rx="4" fill="#006FCF"/><text x="60" y="14" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="10" fill="#FFFFFF" letter-spacing="1px">AMERICAN</text><text x="60" y="26" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="10" fill="#FFFFFF" letter-spacing="1px">EXPRESS</text></svg>
+      </div>
+      <div class="co-logo" title="Amazon">
+        <svg height="24" viewBox="0 0 90 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(5, 0)"><text x="40" y="21" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="20" fill="#111111" letter-spacing="-0.5px">amazon</text><path d="M12 24 C32 32 62 31 72 23 M67 21 L73 23 L69 26" stroke="#FF9900" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      </div>
+      <div class="co-logo" title="Bank of America">
+        <svg height="22" viewBox="0 0 150 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(2, 2)"><path d="M0 8 L10 2 L20 8 L14 20 L4 20 Z" fill="#E31837"/><path d="M6 12 L16 6 L12 16 Z" fill="#002D62"/><text x="85" y="19" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="12" fill="#002D62" letter-spacing="0.5px">BANK OF AMERICA</text></g></svg>
+      </div>
+      <div class="co-logo" title="TCS">
+        <svg height="24" viewBox="0 0 60 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="30" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="22" fill="#00529B" letter-spacing="-0.5px">TCS</text></svg>
+      </div>
+      <div class="co-logo" title="Wipro">
+        <svg height="24" viewBox="0 0 85 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(5, 0)"><circle cx="6" cy="10" r="4.5" fill="#E41B23"/><circle cx="16" cy="10" r="4.5" fill="#009640"/><circle cx="11" cy="18" r="4.5" fill="#0072CE"/><text x="50" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#222222">wipro</text></g></svg>
+      </div>
+      <div class="co-logo" title="Infosys">
+        <svg height="24" viewBox="0 0 80 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="40" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="21" fill="#007CC3" letter-spacing="-0.5px">Infosys</text></svg>
+      </div>
+      <div class="co-logo" title="Flipkart">
+        <svg height="24" viewBox="0 0 100 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(3, 0)"><rect x="0" y="4" width="24" height="24" rx="5" fill="#2874F0"/><text x="7" y="22" font-family="'Poppins', sans-serif" font-weight="800" font-size="17" fill="#FFE11B">f</text><text x="60" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="18" fill="#2874F0">Flipkart</text></g></svg>
+      </div>
+      <div class="co-logo" title="Cognizant">
+        <svg height="24" viewBox="0 0 105 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="52" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="19" fill="#0033A0">Cognizant</text></svg>
+      </div>
+      <div class="co-logo" title="Deloitte">
+        <svg height="24" viewBox="0 0 90 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="45" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="21" fill="#111111">Deloitte<tspan fill="#86BC25">.</tspan></text></svg>
+      </div>
+      <div class="co-logo" title="Genpact">
+        <svg height="24" viewBox="0 0 85 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="42" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#008080">genpact</text></svg>
+      </div>
+      <div class="co-logo" title="Fractal Analytics">
+        <svg height="24" viewBox="0 0 70 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="35" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#4B286D">fractal</text></svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fee + Batch -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Enroll Today</span>
+      <h2>Fee, Batches &amp; Centres</h2>
+      <p>Transparent pricing. Seats are limited per batch — reserve yours early.</p>
+    </div>
+    <div class="fee-wrap">
+      <div class="fee-card">
+        <div class="fee-amount">₹5,500 <span>+ Tax</span></div>
+        <div class="fee-note">* All study materials, projects &amp; certificate included</div>
+        <div class="fee-divider"></div>
+        <div class="fee-row"><span class="lbl">Duration</span><span class="val">5-6 Weeks</span></div>
+        <div class="fee-row"><span class="lbl">Mode</span><span class="val">Online &amp; Offline</span></div>
+        <div class="fee-row"><span class="lbl">Batch Size</span><span class="val">Max 20 Students</span></div>
+        <div class="fee-row"><span class="lbl">Certificate</span><span class="val">The XL Academy</span></div>
+        <div class="fee-divider"></div>
+        <div class="fee-actions">
+          <button class="btn btn-primary" data-xon-click="openModal()" style="width:100%;justify-content:center">Book Free Demo Class</button>
+          <a href="tel:+917303609096" class="btn btn-call" style="width:100%;justify-content:center">Talk to a Counsellor</a>
+        </div>
+      </div>
+      <div>
+        <div class="batch-card">
+          <h3>Upcoming Batches</h3>
+          <div class="batch-row"><div class="info"><b>Weekday Batch</b><small>Mon to Fri — 10:00 AM to 6:00 PM</small></div><span class="badge-open">Starting Soon</span></div>
+          <div class="batch-row"><div class="info"><b>Weekend Batch</b><small>Sat &amp; Sun — 10:00 AM to 6:00 PM</small></div><span class="badge-few">Few Seats Left</span></div>
+          <div class="batch-row"><div class="info"><b>Online Batch</b><small>Flexible — recorded backups included</small></div><span class="badge-open">Open</span></div>
+        </div>
+        <div class="centres-card">
+          <h3>Available Centres</h3>
+          <div class="centre-tags">
+            <a href="/branch-delhi" class="centre-tag">📍 New Delhi (HQ)</a>
+            <a href="/branch-gurugram" class="centre-tag">📍 Gurugram</a>
+            <a href="/branch-noida" class="centre-tag">📍 Noida</a>
+            <a href="/branch-bangalore" class="centre-tag">📍 Bangalore</a>
+            <a href="/branch-pune" class="centre-tag">📍 Pune</a>
+            <a href="/branch-mumbai" class="centre-tag">📍 Mumbai</a>
+            <a href="https://wa.me/917303609096?text=Hi%2C%20I%20am%20interested%20in%20The%20XL%20Academy%20%E2%80%94%20Online%20batch%20for%20the%20Advanced%20Excel%20course.%20Please%20share%20the%20batch%20schedule%20and%20fee%20details." target="_blank" rel="noopener" class="centre-tag centre-tag-online">🌐 Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Market Stats -->
+<section class="market-strip">
+  <div class="container">
+    <div class="market-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Market Opportunity</span>
+        <h2>Excel Skills Are Essential in Every Business</h2>
+        <p>Advanced Excel mastery is required across 90%+ of reporting, finance, and operational job roles in India.</p>
+        <div class="market-salary">₹3.5 – ₹7 LPA</div>
+        <div class="market-salary-lbl">Typical salary range for Advanced Excel &amp; MIS Executives</div>
+      </div>
+      <div class="mstat-grid">
+        <div class="mstat"><div class="mstat-num">90%+</div><div class="mstat-lbl">Office roles requiring Advanced Excel proficiency</div></div>
+        <div class="mstat"><div class="mstat-num">60K+</div><div class="mstat-lbl">Active MIS &amp; Excel job listings across India</div></div>
+        <div class="mstat"><div class="mstat-num">5x</div><div class="mstat-lbl">Faster task completion with Macros &amp; Power Query</div></div>
+        <div class="mstat"><div class="mstat-num">98%</div><div class="mstat-lbl">Placement success rate for Excel course graduates</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Common Questions</span>
+      <h2>Advanced Excel — FAQs</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq"><summary>I already know basic Excel. Is this course still useful?</summary><div class="ans">Yes. If you're comfortable with SUM, VLOOKUP, and basic formatting, you're right at the start level. This course covers everything that hiring managers mean when they write "Advanced Excel" in a job description.</div></details>
+      <details class="faq"><summary>Which Excel version do you teach?</summary><div class="ans">We teach on Microsoft Excel 2019 and Excel 365. XLOOKUP and dynamic arrays are covered — if you're on an older version, we show compatibility alternatives.</div></details>
+      <details class="faq"><summary>Is VBA / Macros difficult to learn?</summary><div class="ans">We cover VBA at a practical level — recording macros, editing them, and writing simple loops. You don't need programming experience. The goal is to automate repetitive tasks, not to become a developer.</div></details>
+      <details class="faq"><summary>Will Advanced Excel help me get a job?</summary><div class="ans">Advanced Excel alone qualifies you for MIS Executive and junior analyst roles (₹3–5 LPA). Combine it with SQL and Power BI to significantly expand your options and salary band.</div></details>
+      <details class="faq"><summary>How long are the live sessions?</summary><div class="ans">Sessions are 1.5–2 hours, typically 3 days per week. The 5-6 week course runs at a focused pace — expect 10–15 hours of live instruction plus assignments and project work.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Master Advanced Excel in 5-6 Weeks</h2>
+      <p>From formulas to MIS dashboards to Macros — build the Excel skills that every analyst job requires. Book your free demo.</p>
+      <div class="row">
+        <button class="btn btn-primary" data-xon-click="openModal()">Book Your Free Demo</button>
+        <a href="https://wa.me/917303609096" target="_blank" rel="noopener" class="btn btn-wa">Get Details on WhatsApp</a>
+        <a href="tel:+917303609096" class="btn btn-call">Talk to a Counsellor</a>
+      </div>
+    </div>
+  </div>
+</section>`;

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CONTACT, NAV, TOPBAR, type NavItem } from '../data/content';
 import { useModal } from './ModalContext';
+import SiteLink from './SiteLink';
 
 function Dropdown({ item, onNavigate }: { item: NavItem; onNavigate: () => void }) {
   const { items, sections } = item.dropdown!;
@@ -14,9 +15,9 @@ function Dropdown({ item, onNavigate }: { item: NavItem; onNavigate: () => void 
             {section && (
               <div className={`dropdown-label${i > 0 ? ' sep' : ''}`}>{section.label}</div>
             )}
-            <a href={sub.href} onClick={onNavigate}>
+            <SiteLink to={sub.href} onClick={onNavigate}>
               {sub.label}
-            </a>
+            </SiteLink>
           </li>
         );
       })}
@@ -62,7 +63,7 @@ export default function Header() {
       </div>
       <header className="nav">
         <div className="container nav-inner">
-          <a href="/" className="logo" onClick={closeMenu}>
+          <SiteLink to="/" className="logo" onClick={closeMenu}>
             <img
               src="/images/logo.png"
               alt="The XL Academy"
@@ -76,16 +77,16 @@ export default function Header() {
             <span className="logo-txt" style={{ display: 'none' }}>
               The XL<span> Academy</span>
             </span>
-          </a>
+          </SiteLink>
 
           <ul className={`menu${menuOpen ? ' open' : ''}`} id="menu">
             {NAV.map((item) => {
               if (!item.dropdown) {
                 return (
                   <li key={item.label}>
-                    <a href={item.href} onClick={closeMenu}>
+                    <SiteLink to={item.href} onClick={closeMenu}>
                       {item.label}
-                    </a>
+                    </SiteLink>
                   </li>
                 );
               }
@@ -94,9 +95,9 @@ export default function Header() {
                   key={item.label}
                   className={`has-drop${openDrop === item.label ? ' open' : ''}`}
                 >
-                  <a href={item.href} onClick={(e) => handleDropTrigger(e, item.label)}>
+                  <SiteLink to={item.href} onClick={(e) => handleDropTrigger(e, item.label)}>
                     {item.label}
-                  </a>
+                  </SiteLink>
                   <Dropdown item={item} onNavigate={closeMenu} />
                 </li>
               );

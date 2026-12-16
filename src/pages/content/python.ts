@@ -1,0 +1,362 @@
+// AUTO-GENERATED from thexlacademy.com/python — do not edit by hand.
+export const pageClass = 'pg-python';
+export const title = "Python for Data Analytics \u2014 The XL Academy";
+export const description = "Learn Python for data analytics \u2014 Pandas, NumPy, Matplotlib, Seaborn, EDA. Job-ready Python training with placement assistance in Delhi, Gurugram, Noida & Online.";
+export const preselect = "Data Analytics with Python & Generative AI";
+export const html = `<!-- Course Hero -->
+<section class="course-hero">
+  <div class="container course-hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span class="sep">›</span>
+        <a href="/#courses">Our Courses</a><span class="sep">›</span>
+        <span>Python for Data Analytics</span>
+      </nav>
+      <h1>Python for Data Analytics</h1>
+      <p class="course-hero-sub">The most in-demand programming language for data work. Go from zero to writing production-ready Python scripts — covering Pandas, NumPy, data visualisation, and exploratory analysis.</p>
+      <div class="qbadges">
+        <span class="qbadge">⏱ <b>2 Months</b></span>
+        <span class="qbadge">🖥 <b>Online &amp; Offline</b></span>
+        <span class="qbadge">🎓 <b>Certificate Included</b></span>
+        <span class="qbadge">💼 <b>100% Placement Assistance</b></span>
+      </div>
+      <div class="course-hero-actions">
+        <button class="btn btn-primary" data-xon-click="openModal()">Book Free Demo Class</button>
+        <a href="https://wa.me/917303609096" target="_blank" rel="noopener" class="btn btn-wa">Get Details on WhatsApp</a>
+      </div>
+    </div>
+    <div class="course-hero-img-wrap">
+      <img src="/images/course-python.png" alt="Python for Data Analytics Course" class="course-hero-img">
+    </div>
+  </div>
+</section>
+
+<!-- Info Strip -->
+<section class="info-strip">
+  <div class="container" style="padding-top:0;padding-bottom:0">
+    <div class="info-strip-inner">
+      <div class="info-item"><div class="info-ic">🕐</div><div><div class="info-val">2 Months</div><div class="info-lbl">Course Duration</div></div></div>
+      <div class="info-item"><div class="info-ic">👨‍💻</div><div><div class="info-val">Online &amp; Offline</div><div class="info-lbl">Learning Mode</div></div></div>
+      <div class="info-item"><div class="info-ic">🏆</div><div><div class="info-val">₹4 – 10 LPA</div><div class="info-lbl">Avg Salary</div></div></div>
+      <div class="info-item"><div class="info-ic">🚀</div><div><div class="info-val">New Batch Soon</div><div class="info-lbl">Limited Seats</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Join + Ratings -->
+<section class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why The XL Academy</span>
+      <h2>What Makes This Program Different</h2>
+      <p>3,000+ learners have chosen The XL Academy over self-paced online platforms. Here's why.</p>
+    </div>
+    <div class="why-grid">
+      <div class="feature">
+        <div class="ic">🎯</div>
+        <h3>Industry-Aligned Curriculum</h3>
+        <p>Regularly updated with the latest tools, technologies, market demands and industry hiring requirements.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">🛠️</div>
+        <h3>Hands-On Learning from Day One</h3>
+        <p>Learn by doing with live projects, real datasets, and practical assignments &amp; become Master in industry tools through practical training.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">👨‍🏫</div>
+        <h3>Industry Expert Trainers</h3>
+        <p>Get trained by experienced professionals with 10+ years of industry expertise, who bring real-world insights, practical knowledge, and interview-focused guidance to every session.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">💼</div>
+        <h3>100% Placement Support</h3>
+        <p>Get job-ready with Resume Building, LinkedIn Optimization, Mock Interviews, Career Mentoring &amp; Placement Assistance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Tools & Technologies -->
+<section class="section courses">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Tools &amp; Technologies</span>
+      <h2>The Python Stack for Data Analytics</h2>
+      <p>Industry-standard libraries used in every analytics and data science team.</p>
+    </div>
+    <div class="skills-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="skill" style="padding:28px 14px"><div class="ic">🐍</div>Python</div>
+      <div class="skill" style="padding:28px 14px"><div class="ic">🔢</div>NumPy</div>
+      <div class="skill" style="padding:28px 14px"><div class="ic">🐼</div>Pandas</div>
+      <div class="skill" style="padding:28px 14px"><div class="ic">📊</div>Matplotlib</div>
+    </div>
+  </div>
+</section>
+
+<!-- Who Should Join -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Is This Course For You?</span>
+      <h2>Who Should Enroll</h2>
+      <p>No prior coding experience required — this course was built to take you from zero to job-ready.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="audience-ic">🎓</div>
+        <div class="audience-title">Fresh Graduates</div>
+        <div class="audience-desc">Build a Python skill that immediately differentiates your resume.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">📊</div>
+        <div class="audience-title">Working Analysts</div>
+        <div class="audience-desc">Add automation and deeper analysis to your Excel/SQL workflow.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">🔬</div>
+        <div class="audience-title">Data Science Aspirants</div>
+        <div class="audience-desc">Python is the prerequisite for ML and AI — start here.</div>
+      </div>
+      <div class="audience-card">
+        <div class="audience-ic">🔄</div>
+        <div class="audience-title">Career Switchers</div>
+        <div class="audience-desc">Any background; no prior coding experience required.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Course Syllabus Section (AWDiz Style Accordion Layout — Navy & Orange Theme) -->
+<section class="section syllabus-section" id="syllabus">
+  <div class="container">
+    <div class="syllabus-top-bar">
+      <div class="section-head" style="margin-bottom:0;text-align:left">
+        <span class="eyebrow">Detailed Curriculum</span>
+        <h2>Python Course Syllabus</h2>
+        <p>Comprehensive 40 Hours / 20 Sessions Training — Module-by-Module Breakdown</p>
+      </div>
+      <button class="syllabus-toggle-btn" id="toggleAllBtn" data-xon-click="toggleAllSyllabus()">
+        <span>▼</span> <span id="toggleAllTxt">Collapse Module</span>
+      </button>
+    </div>
+
+    <div class="syllabus-grid">
+      <!-- Module Python + Statistics + Pyspark -->
+      <div class="syllabus-card active">
+        <div class="syllabus-header" data-xon-click="toggleSyllabus(this)">
+          <div class="syllabus-title-wrap">
+            <div class="syllabus-dot-box"><div class="syllabus-dot-inner"></div></div>
+            <div class="syllabus-title">Python + Statistics + Pyspark</div>
+          </div>
+          <div class="syllabus-arrow">▼</div>
+        </div>
+        <div class="syllabus-body">
+          <ul class="syllabus-topics">
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 1</span>What is Python, Brief History, Career Opportunities, Installing Python, Anaconda &amp; IDE Overview</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 2</span>First Python Program, Objects, Data Types, Immutable vs Mutable, Object Referencing &amp; Operators</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 3</span>%Run &amp; %Load Commands, Strings, Escape Characters, F-String Formatting, Input Statements, Indexing, Slicing &amp; Dicing</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 4</span>Lists, Tuples, Dictionaries, Sets &amp; Control Flow Statements (If-Else Conditions)</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 5</span>For Loops, Enumerator for Iterations, Break/Continue Statements, Nested Loops &amp; While Loops</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 6</span>List Methods, List Comprehension (with If-Else), Tuple Methods &amp; Tuple Comprehension</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 7</span>Dictionary Methods, Dictionary Comprehension, String Methods &amp; Regular Expressions (Regex)</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 8</span>Functions in Python, Lambda Expressions, Map, Filter, Reduce, Zip, Accumulate &amp; Decorators</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 9</span>Modules, Datetime Classes, Iterables vs Iterators, Generators &amp; Generator vs List Performance</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 10</span>Statistics Fundamentals: Population vs Sample, Sampling Techniques, Charts/Graphs &amp; Measures of Central Tendency</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 11</span>Measure of Dispersion, Normalization vs Standardization (Z-Score), 5-Number Summary, Probability &amp; Math/NumPy Practical</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 12</span>OOPs Concepts: Class &amp; Objects, __init__ / __str__ Methods, Abstraction, Inheritance, Super(), Encapsulation &amp; Polymorphism</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 13</span>File Handling in Python, File Modes, 'with' Statement, Exception Handling &amp; Try-Except Blocks</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 14</span>Logging &amp; Debugging, Connecting Python with SQL Server</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 15</span>NumPy Library: Multi-dimensional Array Operations &amp; Computations</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 16</span>Pandas Library: DataFrames, Series, Data Cleaning &amp; Manipulations</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 17</span>Data Analysis &amp; Visualization using Pandas, Matplotlib, Seaborn &amp; Plotly</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 18</span>Real-world Python Project Discussion &amp; Portfolio Project Building</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 19</span>Introduction to Big Data, Apache Spark Overview, PySpark Architecture &amp; PySpark Queries</li>
+            <li class="syllabus-topic"><span class="syllabus-badge">Day 20</span>Git &amp; GitHub Version Control, Essential Git Commands &amp; Building REST APIs in Python</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Career Outcomes -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Career Outcomes</span>
+      <h2>Roles Open to Python Analytics Graduates</h2>
+      <p>Python skills unlock a wide range of analyst and data science roles across India's top employers.</p>
+    </div>
+    <div class="outcomes-grid">
+      <div class="outcome-card">
+        <div class="outcome-role">🐍 Python Data Analyst</div>
+        <div class="salary-pill">₹4 – 10 LPA</div>
+        <div class="outcome-cos">TCS, Wipro, Infosys, HCL, Mphasis, Cognizant</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">📊 Data Analyst</div>
+        <div class="salary-pill">₹4 – 8 LPA</div>
+        <div class="outcome-cos">Flipkart, Amazon, Meesho, Zomato, Urban Company</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">🔬 Junior Data Scientist</div>
+        <div class="salary-pill">₹6 – 12 LPA</div>
+        <div class="outcome-cos">Fractal Analytics, Mu Sigma, Latent View, Tiger Analytics</div>
+      </div>
+      <div class="outcome-card">
+        <div class="outcome-role">🤖 ML Engineer (entry)</div>
+        <div class="salary-pill">₹6 – 14 LPA</div>
+        <div class="outcome-cos">Jio, PhonePe, Paytm, CRED, Razorpay, Swiggy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Placement Companies -->
+<!-- Placement Companies -->
+<div class="companies-strip">
+  <div class="container">
+    <div class="co-label">Our students works at</div>
+    <div class="co-logos">
+      <div class="co-logo" title="Accenture">
+        <svg height="24" viewBox="0 0 115 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(6, 0)"><text x="0" y="24" font-family="'Poppins', sans-serif" font-weight="700" font-size="21" fill="#000000" letter-spacing="-0.5px">accenture</text><path d="M96 3L107 10.5L96 18L101 10.5L96 3Z" fill="#A100FF"/></g></svg>
+      </div>
+      <div class="co-logo" title="American Express">
+        <svg height="26" viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="32" rx="4" fill="#006FCF"/><text x="60" y="14" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="10" fill="#FFFFFF" letter-spacing="1px">AMERICAN</text><text x="60" y="26" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="10" fill="#FFFFFF" letter-spacing="1px">EXPRESS</text></svg>
+      </div>
+      <div class="co-logo" title="Amazon">
+        <svg height="24" viewBox="0 0 90 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(5, 0)"><text x="40" y="21" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="20" fill="#111111" letter-spacing="-0.5px">amazon</text><path d="M12 24 C32 32 62 31 72 23 M67 21 L73 23 L69 26" stroke="#FF9900" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      </div>
+      <div class="co-logo" title="Bank of America">
+        <svg height="22" viewBox="0 0 150 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(2, 2)"><path d="M0 8 L10 2 L20 8 L14 20 L4 20 Z" fill="#E31837"/><path d="M6 12 L16 6 L12 16 Z" fill="#002D62"/><text x="85" y="19" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="12" fill="#002D62" letter-spacing="0.5px">BANK OF AMERICA</text></g></svg>
+      </div>
+      <div class="co-logo" title="TCS">
+        <svg height="24" viewBox="0 0 60 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="30" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="22" fill="#00529B" letter-spacing="-0.5px">TCS</text></svg>
+      </div>
+      <div class="co-logo" title="Wipro">
+        <svg height="24" viewBox="0 0 85 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(5, 0)"><circle cx="6" cy="10" r="4.5" fill="#E41B23"/><circle cx="16" cy="10" r="4.5" fill="#009640"/><circle cx="11" cy="18" r="4.5" fill="#0072CE"/><text x="50" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#222222">wipro</text></g></svg>
+      </div>
+      <div class="co-logo" title="Infosys">
+        <svg height="24" viewBox="0 0 80 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="40" y="23" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="21" fill="#007CC3" letter-spacing="-0.5px">Infosys</text></svg>
+      </div>
+      <div class="co-logo" title="Flipkart">
+        <svg height="24" viewBox="0 0 100 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="translate(3, 0)"><rect x="0" y="4" width="24" height="24" rx="5" fill="#2874F0"/><text x="7" y="22" font-family="'Poppins', sans-serif" font-weight="800" font-size="17" fill="#FFE11B">f</text><text x="60" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="18" fill="#2874F0">Flipkart</text></g></svg>
+      </div>
+      <div class="co-logo" title="Cognizant">
+        <svg height="24" viewBox="0 0 105 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="52" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="19" fill="#0033A0">Cognizant</text></svg>
+      </div>
+      <div class="co-logo" title="Deloitte">
+        <svg height="24" viewBox="0 0 90 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="45" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="800" font-size="21" fill="#111111">Deloitte<tspan fill="#86BC25">.</tspan></text></svg>
+      </div>
+      <div class="co-logo" title="Genpact">
+        <svg height="24" viewBox="0 0 85 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="42" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#008080">genpact</text></svg>
+      </div>
+      <div class="co-logo" title="Fractal Analytics">
+        <svg height="24" viewBox="0 0 70 32" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="35" y="22" text-anchor="middle" font-family="'Poppins', sans-serif" font-weight="700" font-size="20" fill="#4B286D">fractal</text></svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fee + Batch -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Enroll Today</span>
+      <h2>Fee, Batches &amp; Centres</h2>
+      <p>Transparent pricing. Seats are limited per batch — reserve yours early.</p>
+    </div>
+    <div class="fee-wrap">
+      <div class="fee-card">
+        <div class="fee-amount">₹12,000 <span>+ Tax</span></div>
+        <div class="fee-note">* All study materials, projects &amp; certificate included</div>
+        <div class="fee-divider"></div>
+        <div class="fee-row"><span class="lbl">Duration</span><span class="val">2 Months</span></div>
+        <div class="fee-row"><span class="lbl">Mode</span><span class="val">Online &amp; Offline</span></div>
+        <div class="fee-row"><span class="lbl">Batch Size</span><span class="val">Max 20 Students</span></div>
+        <div class="fee-row"><span class="lbl">Certificate</span><span class="val">The XL Academy</span></div>
+        <div class="fee-divider"></div>
+        <div class="fee-actions">
+          <button class="btn btn-primary" data-xon-click="openModal()" style="width:100%;justify-content:center">Book Free Demo Class</button>
+          <a href="tel:+917303609096" class="btn btn-call" style="width:100%;justify-content:center">Talk to a Counsellor</a>
+        </div>
+      </div>
+      <div>
+        <div class="batch-card">
+          <h3>Upcoming Batches</h3>
+          <div class="batch-row"><div class="info"><b>Weekday Batch</b><small>Mon to Fri — 10:00 AM to 6:00 PM</small></div><span class="badge-open">Starting Soon</span></div>
+          <div class="batch-row"><div class="info"><b>Weekend Batch</b><small>Sat &amp; Sun — 10:00 AM to 6:00 PM</small></div><span class="badge-few">Few Seats Left</span></div>
+          <div class="batch-row"><div class="info"><b>Online Batch</b><small>Flexible — recorded backups included</small></div><span class="badge-open">Open</span></div>
+        </div>
+        <div class="centres-card">
+          <h3>Available Centres</h3>
+          <div class="centre-tags">
+            <a href="/branch-delhi" class="centre-tag">📍 New Delhi (HQ)</a>
+            <a href="/branch-gurugram" class="centre-tag">📍 Gurugram</a>
+            <a href="/branch-noida" class="centre-tag">📍 Noida</a>
+            <a href="/branch-bangalore" class="centre-tag">📍 Bangalore</a>
+            <a href="/branch-pune" class="centre-tag">📍 Pune</a>
+            <a href="/branch-mumbai" class="centre-tag">📍 Mumbai</a>
+            <a href="https://wa.me/917303609096?text=Hi%2C%20I%20am%20interested%20in%20The%20XL%20Academy%20%E2%80%94%20Online%20batch%20for%20the%20Python%20for%20Data%20Analytics%20course.%20Please%20share%20the%20batch%20schedule%20and%20fee%20details." target="_blank" rel="noopener" class="centre-tag centre-tag-online">🌐 Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Market Stats -->
+<section class="market-strip">
+  <div class="container">
+    <div class="market-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Market Opportunity</span>
+        <h2>Python Analytics Is High-Demand Across India</h2>
+        <p>Python has become the #1 programming language for analytics, data engineering, and AI. Master Python to unlock high-growth career opportunities.</p>
+        <div class="market-salary">₹5 – ₹12 LPA</div>
+        <div class="market-salary-lbl">Typical salary range for Python Analyst roles in India</div>
+      </div>
+      <div class="mstat-grid">
+        <div class="mstat"><div class="mstat-num">#1</div><div class="mstat-lbl">Most requested programming language for Data Analytics globally</div></div>
+        <div class="mstat"><div class="mstat-num">45K+</div><div class="mstat-lbl">Active Python Analytics job openings in India</div></div>
+        <div class="mstat"><div class="mstat-num">3.5x</div><div class="mstat-lbl">Faster career growth rate for Python-skilled analysts</div></div>
+        <div class="mstat"><div class="mstat-num">96%</div><div class="mstat-lbl">Our learners placed within 60 days of course completion</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Common Questions</span>
+      <h2>Python for Data Analytics — FAQs</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq"><summary>Do I need any prior coding experience?</summary><div class="ans">No. The course starts from absolute basics. We cover everything from variables to DataFrames — no assumptions.</div></details>
+      <details class="faq"><summary>How is this different from online platforms like Udemy or Coursera?</summary><div class="ans">Live instruction with a real faculty member means you can ask questions, get code debugged in class, and receive feedback on your projects. You also get placement support.</div></details>
+      <details class="faq"><summary>Is Python alone enough to get a job?</summary><div class="ans">Python for analytics (Pandas, EDA, visualisation) gets you into analyst roles. For data science or ML roles, you'll want to layer on statistics and ML modules (covered in our Data Science course).</div></details>
+      <details class="faq"><summary>What kind of projects are included?</summary><div class="ans">Two end-to-end capstone projects: a customer sales analysis and an HR attrition analysis — both on real datasets with a full EDA workflow and visualisation output.</div></details>
+      <details class="faq"><summary>How long does each live session last?</summary><div class="ans">Sessions are typically 1.5–2 hours. Online batches have 3 sessions per week. Offline batches run Monday–Wednesday–Friday or Tuesday–Thursday–Saturday based on your selected centre.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Start Writing Python in 10 Weeks</h2>
+      <p>No prior coding needed. Book a free demo and write your first Pandas script in class — on us.</p>
+      <div class="row">
+        <button class="btn btn-primary" data-xon-click="openModal()">Book Your Free Demo</button>
+        <a href="https://wa.me/917303609096" target="_blank" rel="noopener" class="btn btn-wa">Get Details on WhatsApp</a>
+        <a href="tel:+917303609096" class="btn btn-call">Talk to a Counsellor</a>
+      </div>
+    </div>
+  </div>
+</section>`;

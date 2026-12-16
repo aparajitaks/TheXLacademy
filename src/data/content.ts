@@ -31,16 +31,16 @@ export const NAV: NavItem[] = [
     href: '/#courses',
     dropdown: {
       items: [
-        { label: 'Data Science with ML & Generative AI', href: 'data-science' },
-        { label: 'Data Analytics with Python & Generative AI', href: 'data-analytics-python' },
-        { label: 'Data Analytics', href: 'data-analytics' },
-        { label: 'MIS & Reporting', href: 'mis-reporting' },
-        { label: 'Python & Pandas', href: 'python' },
-        { label: 'Machine Learning', href: 'machine-learning' },
-        { label: 'SQL Server', href: 'sql-server' },
-        { label: 'Power BI', href: 'power-bi' },
-        { label: 'Tableau', href: 'tableau' },
-        { label: 'Advanced Excel', href: 'advanced-excel' },
+        { label: 'Data Science with ML & Generative AI', href: '/data-science' },
+        { label: 'Data Analytics with Python & Generative AI', href: '/data-analytics-python' },
+        { label: 'Data Analytics', href: '/data-analytics' },
+        { label: 'MIS & Reporting', href: '/mis-reporting' },
+        { label: 'Python & Pandas', href: '/python' },
+        { label: 'Machine Learning', href: '/machine-learning' },
+        { label: 'SQL Server', href: '/sql-server' },
+        { label: 'Power BI', href: '/power-bi' },
+        { label: 'Tableau', href: '/tableau' },
+        { label: 'Advanced Excel', href: '/advanced-excel' },
       ],
       sections: [
         { beforeIndex: 0, label: 'Career Programs' },
@@ -53,24 +53,24 @@ export const NAV: NavItem[] = [
     href: '#',
     dropdown: {
       items: [
-        { label: 'New Delhi (HO)', href: 'branch-delhi' },
-        { label: 'Gurugram', href: 'branch-gurugram' },
-        { label: 'Noida', href: 'branch-noida' },
-        { label: 'Bangalore', href: 'branch-bangalore' },
-        { label: 'Pune', href: 'branch-pune' },
-        { label: 'Mumbai', href: 'branch-mumbai' },
+        { label: 'New Delhi (HO)', href: '/branch-delhi' },
+        { label: 'Gurugram', href: '/branch-gurugram' },
+        { label: 'Noida', href: '/branch-noida' },
+        { label: 'Bangalore', href: '/branch-bangalore' },
+        { label: 'Pune', href: '/branch-pune' },
+        { label: 'Mumbai', href: '/branch-mumbai' },
       ],
     },
   },
-  { label: 'Placement', href: 'placement' },
-  { label: 'Enroll Now', href: 'enroll' },
+  { label: 'Placement', href: '/placement' },
+  { label: 'Enroll Now', href: '/enroll' },
   {
     label: 'More',
     href: '#',
     dropdown: {
       items: [
-        { label: 'Pay Now', href: 'pay-now' },
-        { label: 'Education Loan', href: 'education-loan' },
+        { label: 'Pay Now', href: '/pay-now' },
+        { label: 'Education Loan', href: '/education-loan' },
       ],
     },
   },
@@ -120,7 +120,7 @@ export type Course = {
 export const COURSES: Course[] = [
   {
     title: 'Data Analytics with Python & Generative AI',
-    href: 'data-analytics-python',
+    href: '/data-analytics-python',
     img: '/images/course-data-analytics-python.jpg',
     rating: '4.8 / 5',
     stacks: 'Advanced Excel, SQL, Power BI, Tableau, Python, Generative AI',
@@ -130,7 +130,7 @@ export const COURSES: Course[] = [
   },
   {
     title: 'Data Science with ML & Generative AI',
-    href: 'data-science',
+    href: '/data-science',
     img: '/images/course-data-science.jpg',
     rating: '4.8 / 5',
     stacks: 'Python, Statistics, ML, Generative AI, Excel, Tableau, Power BI, SQL',
@@ -140,7 +140,7 @@ export const COURSES: Course[] = [
   },
   {
     title: 'Data Analytics',
-    href: 'data-analytics',
+    href: '/data-analytics',
     img: '/images/course-data-analytics.jpg',
     rating: '4.9 / 5',
     stacks: 'Advanced Excel, SQL, Power BI, Tableau',
@@ -150,7 +150,7 @@ export const COURSES: Course[] = [
   },
   {
     title: 'MIS & Reporting',
-    href: 'mis-reporting',
+    href: '/mis-reporting',
     img: '/images/course-mis-reporting.jpg',
     rating: '4.8 / 5',
     stacks: 'Advanced Excel, VBA Automation, SQL, MIS Dashboards',
@@ -172,15 +172,15 @@ export type TechKey =
   | 'statistics';
 
 export const TECHNOLOGIES: { label: string; href: string; key: TechKey }[] = [
-  { label: 'Python', href: 'python', key: 'python' },
-  { label: 'Machine Learning', href: 'machine-learning', key: 'machine-learning' },
-  { label: 'SQL Server', href: 'sql-server', key: 'sql-server' },
-  { label: 'Power BI', href: 'power-bi', key: 'power-bi' },
-  { label: 'Tableau', href: 'tableau', key: 'tableau' },
-  { label: 'Advanced Excel', href: 'advanced-excel', key: 'advanced-excel' },
-  { label: 'Pandas', href: 'python', key: 'pandas' },
-  { label: 'NumPy', href: 'python', key: 'numpy' },
-  { label: 'Statistics', href: 'data-science', key: 'statistics' },
+  { label: 'Python', href: '/python', key: 'python' },
+  { label: 'Machine Learning', href: '/machine-learning', key: 'machine-learning' },
+  { label: 'SQL Server', href: '/sql-server', key: 'sql-server' },
+  { label: 'Power BI', href: '/power-bi', key: 'power-bi' },
+  { label: 'Tableau', href: '/tableau', key: 'tableau' },
+  { label: 'Advanced Excel', href: '/advanced-excel', key: 'advanced-excel' },
+  { label: 'Pandas', href: '/python', key: 'pandas' },
+  { label: 'NumPy', href: '/python', key: 'numpy' },
+  { label: 'Statistics', href: '/data-science', key: 'statistics' },
 ];
 
 export const GALLERY: string[] = Array.from(
@@ -305,23 +305,23 @@ export const FAQS = [
 
 export const FOOTER_LINKS = {
   branches: [
-    { label: 'New Delhi (HO)', href: 'branch-delhi' },
-    { label: 'Gurugram', href: 'branch-gurugram' },
-    { label: 'Noida', href: 'branch-noida' },
-    { label: 'Bangalore', href: 'branch-bangalore' },
-    { label: 'Pune', href: 'branch-pune' },
-    { label: 'Mumbai', href: 'branch-mumbai' },
+    { label: 'New Delhi (HO)', href: '/branch-delhi' },
+    { label: 'Gurugram', href: '/branch-gurugram' },
+    { label: 'Noida', href: '/branch-noida' },
+    { label: 'Bangalore', href: '/branch-bangalore' },
+    { label: 'Pune', href: '/branch-pune' },
+    { label: 'Mumbai', href: '/branch-mumbai' },
   ],
   courses: [
-    { label: 'Data Science with ML & Generative AI', href: 'data-science' },
-    { label: 'Data Analytics with Python & Generative AI', href: 'data-analytics-python' },
-    { label: 'Data Analytics', href: 'data-analytics' },
-    { label: 'MIS & Reporting', href: 'mis-reporting' },
-    { label: 'Python & Pandas', href: 'python' },
-    { label: 'Power BI', href: 'power-bi' },
-    { label: 'Tableau', href: 'tableau' },
-    { label: 'SQL Server', href: 'sql-server' },
-    { label: 'Advanced Excel', href: 'advanced-excel' },
+    { label: 'Data Science with ML & Generative AI', href: '/data-science' },
+    { label: 'Data Analytics with Python & Generative AI', href: '/data-analytics-python' },
+    { label: 'Data Analytics', href: '/data-analytics' },
+    { label: 'MIS & Reporting', href: '/mis-reporting' },
+    { label: 'Python & Pandas', href: '/python' },
+    { label: 'Power BI', href: '/power-bi' },
+    { label: 'Tableau', href: '/tableau' },
+    { label: 'SQL Server', href: '/sql-server' },
+    { label: 'Advanced Excel', href: '/advanced-excel' },
   ],
   socials: [
     { label: 'Facebook', href: 'https://www.facebook.com/thexla' },
@@ -330,10 +330,10 @@ export const FOOTER_LINKS = {
     { label: 'Instagram', href: 'https://instagram.com/academythexl' },
   ],
   legal: [
-    { label: 'Blog', href: 'blog' },
-    { label: 'Privacy Policy', href: 'privacy-policy.html' },
-    { label: 'Terms & Conditions', href: 'terms-conditions.html' },
-    { label: 'Refund Policy', href: 'cancellation-refund.html' },
+    { label: 'Blog', href: '/blog' },
+    { label: 'Privacy Policy', href: '/privacy-policy' },
+    { label: 'Terms & Conditions', href: '/terms-conditions' },
+    { label: 'Refund Policy', href: '/cancellation-refund' },
   ],
 };
 

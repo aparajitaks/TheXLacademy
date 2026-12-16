@@ -8,7 +8,9 @@ import {
   useState,
   type ReactNode,
 } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { DEMO_ENDPOINT } from '../data/content';
+import SiteLink from './SiteLink';
 
 export type OpenModalOptions = {
   /** Heading (supports inline <span> accent markup, matching the reference). */
@@ -43,6 +45,7 @@ export function ModalProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<FormState>('');
   const [message, setMessage] = useState('');
   const formRef = useRef<HTMLFormElement>(null);
+  const navigate = useNavigate();
 
   const openModal = useCallback((o: OpenModalOptions = {}) => {
     const isSyllabus = (o.title || '').includes('Syllabus');
@@ -70,6 +73,18 @@ export function ModalProvider({ children }: { children: ReactNode }) {
     return () => document.removeEventListener('keydown', onKey);
   }, [closeModal]);
 
+  // Expose the reference's global helpers so the captured page markup
+  // (inline `openModal(...)` handlers) keeps working unchanged.
+  useEffect(() => {
+    window.openModal = (title, subtitle, courseName, buttonText) =>
+      openModal({ title, subtitle, course: courseName, buttonText });
+    window.closeModal = closeModal;
+    return () => {
+      delete window.openModal;
+      delete window.closeModal;
+    };
+  }, [openModal, closeModal]);
+
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = formRef.current;
@@ -95,8 +110,12 @@ export function ModalProvider({ children }: { children: ReactNode }) {
 
     const succeed = () => {
       setState('success');
-      setMessage('✓ Thanks! Our counsellor will call you within 24 hours.');
+      setMessage('✓ Thanks! Redirecting…');
       form.reset();
+      window.setTimeout(() => {
+        closeModal();
+        navigate('/thank-you');
+      }, 400);
     };
     const fail = () => {
       setState('error');
@@ -186,8 +205,8 @@ export function ModalProvider({ children }: { children: ReactNode }) {
                 {message}
               </div>
               <p className="modal-foot">
-                By submitting, you agree to our <a href="terms-conditions.html">Terms</a> and{' '}
-                <a href="privacy-policy.html">Privacy Policy</a>. We never spam.
+                By submitting, you agree to our <SiteLink to="/terms-conditions">Terms</SiteLink> and{' '}
+                <SiteLink to="/privacy-policy">Privacy Policy</SiteLink>. We never spam.
               </p>
             </form>
           </div>

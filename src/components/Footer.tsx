@@ -1,4 +1,5 @@
 import { CONTACT, FOOTER_LINKS } from '../data/content';
+import SiteLink from './SiteLink';
 
 const SOCIAL_PATHS: Record<string, string> = {
   Facebook:
@@ -18,9 +19,9 @@ export default function Footer() {
         <div className="foot-grid">
           <div>
             <div className="foot-logo">
-              <a href="/" className="foot-logo-img-wrap">
+              <SiteLink to="/" className="foot-logo-img-wrap">
                 <img src="/images/logo.png" alt="The XL Academy" className="foot-logo-img" />
-              </a>
+              </SiteLink>
             </div>
             <p>Professional training for Data Science, Analytics &amp; MIS — Online &amp; Offline across 6 cities.</p>
             <div className="socials">
@@ -39,7 +40,7 @@ export default function Footer() {
             <ul>
               {FOOTER_LINKS.branches.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href}>{l.label}</a>
+                  <SiteLink to={l.href}>{l.label}</SiteLink>
                 </li>
               ))}
             </ul>
@@ -50,7 +51,7 @@ export default function Footer() {
             <ul>
               {FOOTER_LINKS.courses.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href}>{l.label}</a>
+                  <SiteLink to={l.href}>{l.label}</SiteLink>
                 </li>
               ))}
             </ul>
@@ -59,7 +60,7 @@ export default function Footer() {
             </h4>
             <ul>
               <li>
-                <a href="blog">Blog &amp; Insights</a>
+                <SiteLink to="/blog">Blog &amp; Insights</SiteLink>
               </li>
             </ul>
           </div>
@@ -82,9 +83,9 @@ export default function Footer() {
           <div>© 2026 The XL Academy. All rights reserved.</div>
           <div style={{ display: 'flex', gap: 18 }}>
             {FOOTER_LINKS.legal.map((l) => (
-              <a key={l.href} href={l.href}>
+              <SiteLink key={l.href} to={l.href}>
                 {l.label}
-              </a>
+              </SiteLink>
             ))}
           </div>
         </div>
